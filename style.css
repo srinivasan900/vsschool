@@ -1,0 +1,344 @@
+ .img{
+    background-image: url('images/schoolcampus.jpg');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        height: 100vh;
+        /* width: 200px; */
+       /* height: 300px; */
+       
+          
+}
+.header{
+    padding-right: 20px;
+    color: rgb(40, 2, 110);
+   
+}
+.mainmenu a {
+    text-decoration: none;
+ }
+ .mainmenu nav ul,li{
+    text-decoration: none;
+    
+ }
+ .schooltitle h2{
+    padding:70px;
+    color: rgb(10, 2, 126);
+ }
+ .schooltitle a:hover{
+   color:rgb(54, 4, 83);
+ }
+ 
+ .logo{
+    padding:20px;
+ }
+ 
+ .features ul{
+   color: rgb(250, 236, 249);
+   list-style:disc;
+   background-color: rgb(6, 3, 31);
+   height: 150px;
+   font-size: large;
+   
+ }
+
+ .text{
+   color: rgb(229, 236, 233);
+   font-size: larger;
+ }
+ h5{
+   background-color: rgb(124, 2, 2);
+   color: #dee4cf;
+   font-weight: bold;
+ }
+ .text{
+   text-align:justify;
+   font-size: large;
+   line-height:1.7;
+   
+ }
+ .schoolname{
+  text-align:center;
+  color: blueviolet;
+ }
+ .schoolname{ 
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+   height: 30vh;
+    margin: 0;
+   }
+    .schoolname{ 
+     
+      font-size: 2.5rem;
+       font-weight: bold;
+        color: #dee4cf; 
+        text-shadow: 0 0 5px #00f, 0 0 10px #00f, 0 0 20px #00f, 0 0 40px #0ff, 0 0 80px #0ff; 
+        animation: schoolname 1s ease-in-out infinite alternate; } 
+        @keyframes .schoolname{ 
+          from { text-shadow: 0 0 5px #00f, 0 0 10px #00f, 0 0 20px #00f, 0 0 40px #0ff, 0 0 80px #0ff; } 
+          to { text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff, 0 0 50px #00f, 0 0 100px #00f; }
+        }
+
+      .content{ 
+        font-size: 20px; 
+        text-align: justify;
+        animation: content 5s infinite; 
+        font-family: Arial, sans-serif; 
+      }
+      .fees{
+        background-color: rgb(23, 3, 95);
+        color:#dee4cf;
+        font-weight: 500;
+        font-size: large;
+      }
+      .table th{
+        background-color: rgb(65, 7, 7);
+        color: aliceblue;
+      }
+      .table td{
+      color: rgb(230, 243, 243);
+      background-color: #5806b62d;
+      }
+    .feestructure{
+      color: #160438;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      text-align: center;
+      font-style: oblique;
+    }
+    .Applicationform{
+      text-align:center;
+      color: rgb(211, 201, 218);
+      background-color: black;
+    }
+    .lastlink,ul{
+      list-style-type: none;
+      line-height: 1.7;
+    }
+  label{
+    color:#23024e;
+    font-weight: bold;
+  }
+  footer{
+    background-color: hsl(300, 7%, 3%);
+    color: #dddddd;
+
+  }
+  .add{
+    text-align: start;
+    font-size: medium;
+    color: rgb(15, 85, 151);
+    padding: 10px;
+    font-style: italic;
+    font-weight: bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+  .con{
+    font-size:x-large;
+    color: #d7d8d1;
+  }
+  .con,a{
+    color: #d6d1d8;
+  }
+  .linking{
+    text-decoration: underline;
+    color: #bb23bb;
+    font-weight: bolder;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+ .contactimg{
+  background-image: url("images/contactbackground.jpg");
+  background-position: 100%;
+  background-repeat: no-repeat;
+  background-attachment:fixed;
+        /* width: 200px; */
+       /* height: 300px; */
+
+ }
+ .applicationbackground{
+  background-image: url("images/applicationbackground.jpg");
+  background-position: 100%;
+  background-repeat: no-repeat;
+  background-attachment:fixed;
+  padding-left:3px ; 
+  padding-right:3px ;
+ }
+ .homebackground{
+  background-image: url("images/homepage.jpg");
+  background-position: 100%;
+  background-repeat: no-repeat;
+  background-attachment:fixed;
+  padding-left:10px ; 
+  padding-right:10px ;
+ }
+ @keyframes zoomIn {
+      0% {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(10);
+      }
+    }
+
+    .field {
+      animation: zoomIn 3s ease-out;
+      background-color: #fff;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    }
+
+    legend {
+      font-size: 1.2rem;
+    }
+    .features h3 {
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    .features .col-md-4 {
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    /* Delays for animation */
+    .features .col-md-4:nth-child(1) { animation-delay: 0.2s; }
+    .features .col-md-4:nth-child(2) { animation-delay: 0.4s; }
+    .features .col-md-4:nth-child(3) { animation-delay: 0.6s; }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    #visit-message {
+      font-size: 0.95rem;
+      color: #555;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+#loginForm {
+      animation: fadeInUp 1s ease-in-out;
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+  
+    fieldset {
+      background: #e77878;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    fieldset:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Legend glow effect */
+    legend {
+      border-radius: 8px;
+      text-align: center;
+      
+      font-weight: bold;
+      animation: glow 0.5s infinite alternate;
+      background-color: rgba(199, 21, 133, 0.6);
+    }
+    
+    @keyframes glow {
+      from {
+        box-shadow: 0 0 10px #ff416c;
+      }
+      to {
+        box-shadow: 0 0 20px #ff4b2b, 0 0 30px #ff416c;
+      }
+    }
+    .btn-neon {
+  background: none;
+  color: #06020c;
+  font-weight: bold;
+  border: 2px solid #ff1493;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 0 5px #ff1493, 0 0 10px #ff1493 inset;
+}
+
+.btn-neon:hover {
+  background: #6e14ff;
+  color: rgb(5, 0, 0);
+  box-shadow: 0 0 20px #ff1493, 0 0 40px #ff1493;
+}
+
+.student-img{
+         background-image: url(11.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        height: 100vh;
+       background-attachment:;
+}
+/* Container for header */
+  :admindetails h1 {
+    font-size: 3rem;
+    color: #4a90e2;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    position: relative;
+    opacity: 0; /* Start hidden for animation */
+    animation: fadeInMove 2s ease forwards; /* Animate on load */
+  }
+
+  /* Underline effect */
+  :admindetails h1::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 4px;
+    background: #4a90e2;
+    margin: 10px auto 0;
+    transition: width 0.5s ease;
+  }
+
+  :admindetails h1:hover::after {
+    width: 50%;
+  }
+
+  /* Fade-in and slide-down animation */
+  @keyframes fadeInMove {
+    0% {
+      opacity: 0;
+      transform: translateY(-50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  :stu_tables{
+    color:#d7d8d1;
+  }
